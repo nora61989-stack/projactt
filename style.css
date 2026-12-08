@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #f0f8f8;
+    color: #2d4526;
+    line-height: 1.9;
+    padding: 20px;
+    transition: background-color 0.4s, color 0.4s;
+}
+
+.main-header {
+    background: linear-gradient(135deg, #14424e, #2878a8);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.main-header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.main-header p {
+    font-size: 17px;
+}
+
+.student-info {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border-right: 5px solid #2878a8;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.content-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #17628a;
+    font-size: 23px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #d7e7f0;
+    padding-bottom: 8px;
+}
+
+p {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+ul, ol {
+    padding-right: 30px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+pre {
+    background-color: #eaf1f7;
+    color: #153b5b;
+    direction: ltr;
+    text-align: left;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin: 15px 0;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #17628a;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #cbd8e2;
+    padding: 12px;
+}
+
+tr:nth-child(even) {
+    background-color: #edf4f8;
+}
+
+.research-image {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.interaction-section {
+    background-color: #dceaf3;
+    text-align: center;
+    padding: 30px;
+    margin: 25px 0;
+    border-radius: 15px;
+}
+
+button {
+    background-color: #17628a;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0e3e60;
+    transform: translateY(-2px);
+}
+
+#welcomeMessage {
+    color: #17628a;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+footer {
+    background-color: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* الوضع الليلي */
+body.dark-mode {
+    background-color: #17212d;
+    color: #f1f4f7;
+}
+
+body.dark-mode .content-section,
+body.dark-mode .student-info {
+    background-color: #263648;
+    color: #f1f4f7;
+}
+
+body.dark-mode h2 {
+    color: #83c9f0;
+}
+
+body.dark-mode .interaction-section {
+    background-color: #30465b;
+}
+
+body.dark-mode #welcomeMessage {
+    color: #83c9f0;
+}
+
+body.dark-mode pre {
+    background-color: #17212d;
+    color: #b9e1fa;
+}
+
+body.dark-mode tr:nth-child(even) {
+    background-color: #30465b;
+}
+
+body.dark-mode td {
+    border-color: #607487;
+}
+
+/* تنسيق الشاشات الصغيرة */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .main-header h1 {
+        font-size: 22px;
+    }
+
+    .content-section {
+        padding: 17px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    button {
+        width: 90%;
+    }
+}

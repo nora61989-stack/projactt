@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - تصميم المواقع</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="main-header">
+        <h1>CSS: كيف نغيّر الألوان والخطوط وتصميم المواقع</h1>
+        <p>تعلم أساسيات تنسيق صفحات الويب وتصميمها</p>
+    </header>
+
+    <div class="student-info">
+        <p><strong>الاسم بالكامل:</strong> نورا السيد سالم محمد عبدالعال</p>
+        <p><strong>الرقم الجامعي:</strong> 2502731</p>
+        <p><strong>رقم السكشن:</strong> 166</p>
+        <p><strong>المادة:</strong> تطبيقات الإنترنت والمنصات الإلكترونية</p>
+    </div>
+
+    <main>
+
+        <section class="content-section">
+            <h2>مقدمة</h2>
+            <p>
+                عندما نفتح أي موقع إلكتروني فإن أول ما يلفت انتباهنا هو شكله:
+                ألوانه وخطوطه وترتيب عناصره على الشاشة.
+                لغة HTML مسؤولة عن هيكل المحتوى، أما CSS فهي المسؤولة
+                عن المظهر والتصميم.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>1- أساسيات CSS وطرق ربطه بالصفحة</h2>
+            <p>
+                تتكون قاعدة CSS من محدد (Selector) يحدد العنصر المستهدف،
+                وخصائص (Properties) وقيمها.
+            </p>
+
+            <pre>
+h1 {
+    color: navy;
+    font-size: 32px;
+}
+            </pre>
+
+            <p>هناك ثلاث طرق لإضافة CSS إلى صفحة HTML:</p>
+
+            <div class="table-container">
+                <table>
+                    <tr>
+                        <th>الطريقة</th>
+                        <th>مكان الكتابة</th>
+                        <th>الاستخدام</th>
+                    </tr>
+                    <tr>
+                        <td>Inline</td>
+                        <td>داخل العنصر نفسه</td>
+                        <td>تعديل عنصر واحد</td>
+                    </tr>
+                    <tr>
+                        <td>Internal</td>
+                        <td>داخل وسم Style</td>
+                        <td>صفحة واحدة</td>
+                    </tr>
+                    <tr>
+                        <td>External</td>
+                        <td>ملف منفصل style.css</td>
+                        <td>جميع صفحات الموقع</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>2- كيف نغيّر الألوان</h2>
+            <p>
+                تستخدم CSS خاصية color للتحكم في لون النص،
+                وخاصية background-color للتحكم في لون الخلفية،
+                كما يمكن استخدام border-color للحدود.
+            </p>
+
+            <ul>
+                <li>اسم اللون مثل red وtomato.</li>
+                <li>HEX مثل #1a4d8f.</li>
+                <li>RGB وRGBA.</li>
+                <li>HSL.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2>3- كيف نغيّر الخطوط</h2>
+            <p>تتحكم CSS في شكل النص من خلال مجموعة من الخصائص:</p>
+
+            <ul>
+                <li>font-family: نوع الخط.</li>
+                <li>font-size: حجم الخط.</li>
+                <li>font-weight: سمك الخط.</li>
+                <li>font-style: شكل الخط.</li>
+                <li>line-height: المسافة بين الأسطر.</li>
+                <li>text-align: محاذاة النص.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2>4- كيف نغيّر تصميم الموقع (Layout)</h2>
+            <p>يوجد أكثر من أسلوب للتحكم في تصميم الصفحة:</p>
+
+            <ul>
+                <li>Box Model: نموذج الصندوق.</li>
+                <li>Flexbox: ترتيب العناصر في صف أو عمود.</li>
+                <li>CSS Grid: تقسيم الصفحة إلى صفوف وأعمدة.</li>
+                <li>Responsive Design: التصميم المتجاوب مع الشاشات.</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2>5- الصور التوضيحية</h2>
+
+            <p>صورة توضح استخدام الكمبيوتر في تصميم المواقع:</p>
+
+            <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+                alt="Computer and web development"
+                class="research-image"
+            >
+
+            <p>صورة أخرى توضح العمل على التكنولوجيا:</p>
+
+            <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+                alt="Technology and computer"
+                class="research-image"
+            >
+        </section>
+
+        <section class="content-section">
+            <h2>الخاتمة</h2>
+            <p>
+                تعد CSS الأداة الأساسية التي تحول صفحة HTML البسيطة
+                إلى موقع جذاب ومنظم. فبتغيير الألوان نعبّر عن هوية الموقع،
+                وبتغيير الخطوط نحسن القراءة والانطباع،
+                وباستخدام Flexbox وGrid وMedia Queries
+                نضمن ظهور الموقع بشكل مرتب على جميع الأجهزة.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>المراجع والمصادر</h2>
+
+            <ol>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">MDN Web Docs - CSS: Cascading Style Sheets</a></li>
+
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables" target="_blank">MDN Web Docs - CSS Custom Properties</a></li>
+
+<li><a href="https://www.w3schools.com/css/" target="_blank">W3Schools - CSS Tutorial</a></li>
+
+<li><a href="https://css-tricks.com/" target="_blank">CSS-Tricks - Flexbox and CSS Grid</a></li>
+
+<li><a href="https://fonts.google.com/" target="_blank">Google Fonts</a></li>
+
+<li><a href="https://www.w3.org/Style/CSS/" target="_blank">W3C - Cascading Style Sheets</a></li>
+            </ol>
+        </section>
+
+        <section class="interaction-section">
+            <h2>جرب التفاعل مع الصفحة</h2>
+
+            <button id="welcomeBtn">اضغط هنا للترحيب</button>
+
+            <p id="welcomeMessage"></p>
+
+            <button id="colorBtn">تغيير لون الخلفية</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026</p>
+        <p>إعداد الطالبة: نورا السيد</p>
+    </footer>
+
+</body>
+</html>
